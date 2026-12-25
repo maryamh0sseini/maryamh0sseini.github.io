@@ -1,4 +1,4 @@
-# Worldinmarketing
+# World in Marketing
 
 A reproducible personal blog built with [Quarto](https://quarto.org/),
 featuring two computational posts (one in R, one in Python) that analyze
