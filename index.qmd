@@ -5,5 +5,6 @@ title: "worldinmarketing"
 ![](images/profile.jpg){width=250px}
 
 
-Hi, I'm Maryam! I'm a Master's student in Data Science at UBC. Before starting the program, I studied marketing and worked as a marketing manager for 5 years. I'm passionate about using data to solve real-world problems, and I'm excited to build on my background in marketing analytics here at MDS.
+Hi, I'm Maryam! I'm pursuing a Master of Data Science at the University of British Columbia (UBC), building on my background in marketing, business operations, and analytics.
 
+I'm interested in applying data science and analytical methods to real-world business challenges, particularly in revenue and marketing operations, growth analytics, and customer insights.
